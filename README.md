@@ -1,4 +1,4 @@
-# shoppingsite
+# FoodieHunter
 
 Some screenshots from the project.
 
